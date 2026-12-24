@@ -4,478 +4,581 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Rom Himelstein</title>
-  <meta name="description" content="Rom Himelstein — MSc Researcher & Research Lead at ATLAS Lab, Technion. AI safety, LLM security, and adversarial ML." />
+  <meta name="description" content="Rom Himelstein: AI safety and security researcher at the Technion (ATLAS Lab). Jailbreaks, refusal, hidden biases, and defenses for LLMs and multi-agent systems. Papers at AAAI, EMNLP, NeurIPS, ICML." />
+  <meta property="og:title" content="Rom Himelstein: AI Safety & Security Research" />
+  <meta property="og:description" content="Researcher at the Technion's ATLAS Lab, working on LLM safety and security: jailbreaks, refusal, bias, and defenses." />
+  <meta property="og:image" content="images/profile.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/jpeg" href="images/profile.jpeg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════════════════════
-       NAV
-  ═══════════════════════════════════════════ -->
-  <nav class="nav">
-    <div class="nav-inner container">
-      <a class="nav-brand" href="#hero">Rom Himelstein</a>
-<ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#talks">Talks</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <!-- ═════════════ NAV ═════════════ -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">Rom Himelstein</a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- ═══════════════════════════════════════════
-       HERO
-  ═══════════════════════════════════════════ -->
-  <section id="hero" class="hero">
-    <div class="container hero-inner">
+  <main id="top">
 
-      <!-- Two-column grid: left text / right photo -->
-      <div class="hero-grid">
-        <div class="hero-left">
+    <!-- ═════════════ HERO ═════════════ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">AI Safety &amp; Security Researcher</p>
           <h1>Rom Himelstein</h1>
-          <p class="hero-subtitle">MSc Researcher · ATLAS Lab · Technion – Israel Institute of Technology</p>
-          <p class="hero-bio">
-            MSc researcher at the Technion breaking LLMs, deliberately. I work at the intersection of AI safety and security, studying jailbreaks, silenced biases, and refusal dynamics, with papers at AAAI, EMNLP, NeurIPS, and AACL. On the side I build adversarial attack frameworks, RAG agents, and IoT gloves. I also give talks at BlackHat and AI tech companies such as Google, Team8, and Radware.
+          <p class="hero-role">
+            MSc researcher &amp; lab supervisor at the
+            <a href="https://www.linkedin.com/company/atlas-lab-technion/" target="_blank" rel="noopener">ATLAS Lab</a>,
+            Technion – Israel Institute of Technology
           </p>
-          <div class="hero-links">
+          <p class="hero-lede">
+            I work on the safety and security of large language models: jailbreak attacks and defenses,
+            refusal mechanisms, biases hidden by alignment, and attacks on multi-agent systems.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Selected work</a>
+            <a href="https://scholar.google.com/citations?user=QhRpd7MAAAAJ" class="btn" target="_blank" rel="noopener">Google Scholar</a>
             <a href="https://github.com/wr0om" class="btn" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=QhRpd7MAAAAJ" class="btn btn-outline" target="_blank" rel="noopener">Scholar</a>
-            <a href="https://www.linkedin.com/in/technion/" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
-            <button class="btn btn-outline copy-email" data-email="romh@campus.technion.ac.il">
-              Email
-              <span class="copy-tooltip">Copied!</span>
-            </button>
+            <a href="https://www.linkedin.com/in/technion/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:romh@campus.technion.ac.il" class="btn">Email</a>
           </div>
         </div>
-        <div class="hero-right">
-          <div class="hero-photo-wrap">
-            <img src="images/profile.jpeg" alt="Rom Himelstein" class="profile-photo" />
-          </div>
-          <div class="hero-tags">
-            <span class="research-tag">AI Safety</span>
-            <span class="research-tag">LLM Security</span>
-            <span class="research-tag">Adversarial ML</span>
-            <span class="research-tag">Jailbreaks</span>
-            <span class="research-tag">Alignment</span>
-          </div>
+        <div class="hero-photo">
+          <img src="images/profile.jpeg" alt="Portrait of Rom Himelstein" width="600" height="600" />
         </div>
       </div>
 
-    </div>
-  </section>
+      <!-- At-a-glance highlights -->
+      <div class="container">
+        <ul class="highlights" aria-label="Highlights">
+          <li>
+            <span class="hl-kicker">Award</span>
+            <span class="hl-text">Honorable Mention, Israeli National AI Safety Research Award</span>
+          </li>
+          <li>
+            <span class="hl-kicker">2 orals</span>
+            <span class="hl-text">AAAI 2026 (first author) &amp; EMNLP 2026 Main</span>
+          </li>
+          <li>
+            <span class="hl-kicker">11 papers</span>
+            <span class="hl-text">AAAI · EMNLP · NeurIPS · ICML · AACL</span>
+          </li>
+          <li>
+            <span class="hl-kicker">Speaker</span>
+            <span class="hl-text">Black Hat SecTor · Google DevFest · Radware · Team8 · Zenity</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-  <!-- ═══════════════════════════════════════════
-       ABOUT
-  ═══════════════════════════════════════════ -->
-  <section id="about" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">About</h2>
-      <div class="about-text">
-        <p>
-          I am an MSc student and Research Lead at the
-          <a href="https://www.linkedin.com/company/atlas-lab-technion/" target="_blank" rel="noopener">ATLAS Lab</a>
-          (AI Trust, Learning, Architecture, and Security) at the Technion –
-          Israel Institute of Technology. My research asks a simple question: what happens
-          when safety-aligned models are pushed? I study adversarial jailbreaks, hidden biases
-          that refusal mechanisms suppress, padding side-effects, and the mechanics of
-          compliance — with papers at AAAI, EMNLP, NeurIPS, and AACL.
-        </p>
-        <p>
-          Outside the lab, I build: RAG-powered agents, adversarial NLP tools, robotics
-          simulations, and an IoT glove that reads hand gestures. I also bring the research
-          to practitioners — speaking at BlackHat / SecTor, Google DevFest, Zenity, and
-          Team8 on why AI security is still an unsolved problem.
-        </p>
-        <div class="affiliation-badges">
-          <a href="https://www.linkedin.com/company/atlas-lab-technion/" class="affil-badge" target="_blank" rel="noopener">ATLAS Lab · Technion</a>
+    <!-- ═════════════ SELECTED WORK ═════════════
+         Featured papers with a short plain-language summary.
+         To feature a paper: copy a <article class="work-card"> block. -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Work</h2>
+          
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ═══════════════════════════════════════════
-       PUBLICATIONS
-       ── To add a paper: copy one <article class="pub-card"> block.
-       ── data-tags: space-separated from {ai-safety, llm-security, hallucination, quantization}
-  ═══════════════════════════════════════════ -->
-  <section id="publications" class="section">
-    <div class="container">
-      <h2 class="section-title">Publications</h2>
-
-<div class="pub-grid">
-
-        <!-- ── PAPER 1 ── -->
-        <article class="pub-card" data-tags="ai-safety">
-          <img src="images/papers/paper1.png" class="pub-thumb" alt="Step-Wise Refusal Dynamics paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-arxiv">
-              <img src="images/logos/arxiv-logo.svg" alt="arXiv" class="pub-venue-logo" />
-              <span class="pub-venue">arXiv · 2026</span>
+        <!-- Lead paper -->
+        <article class="work-lead">
+          <div class="work-lead-media">
+            <img src="images/papers/paper2.png" alt="Figure from Silenced Biases" loading="lazy" />
+          </div>
+          <div class="work-lead-body">
+            <div class="badges">
+              <span class="badge badge-accent">AAAI 2026 · Oral</span>
+              <span class="badge">First author</span>
+              <span class="badge badge-gold">National AI Safety Award, HM</span>
             </div>
-            <h3 class="pub-title">Step-Wise Refusal Dynamics in Autoregressive and Diffusion Language Models</h3>
-            <p class="pub-authors">Eliron Rahimi, Elad Hirshel, Rom Himelstein, Amit LeVi, Avi Mendelson, Chaim Baskin</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2602.02600" class="tag" target="_blank" rel="noopener">arXiv</a>
+            <h3>Silenced Biases: The Dark Side LLMs Learned to Refuse</h3>
+            <p class="work-summary">
+              Safety-aligned LLMs often appear unbiased because they refuse sensitive questions. We introduce the
+              <strong>Silenced Bias Benchmark (SBB)</strong>, which uses activation steering to reduce refusals and
+              measure the biases they hide. Across 10 LLMs and 100K prompts per model, models that look fair in
+              direct answers show large differences in latent bias.
+            </p>
+            <p class="work-authors"><b>Rom Himelstein</b>, Amit LeVi, Brit Youngmann, Yaniv Nemcovsky, Avi Mendelson</p>
+            <div class="links">
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/41078" target="_blank" rel="noopener">Paper</a>
+              <a href="https://arxiv.org/abs/2511.03369" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://underline.io/events/501/sessions/21734/lecture/143406-silenced-biases-the-dark-side-llms-learned-to-refuse" target="_blank" rel="noopener">Talk</a>
+              <a href="https://www.cs.technion.ac.il/news/view-new.php?nwid=1632" target="_blank" rel="noopener">Award news</a>
             </div>
           </div>
         </article>
 
-        <!-- ── PAPER 2 ── -->
-        <article class="pub-card" data-tags="ai-safety">
-          <img src="images/papers/paper2.png" class="pub-thumb" alt="Silenced Biases paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-aaai">
-              <img src="images/logos/aaai-logo.svg" alt="AAAI" class="pub-venue-logo" />
-              <span class="pub-venue">AAAI 2026 · AI Alignment Track · Oral</span>
-            </div>
-            <h3 class="pub-title">Silenced Biases: The Dark Side LLMs Learned to Refuse</h3>
-            <p class="pub-authors">Rom Himelstein, Amit LeVi, Brit Youngmann, Yaniv Nemcovsky, Avi Mendelson</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2511.03369" class="tag" target="_blank" rel="noopener">arXiv</a>
-              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/41078" class="tag" target="_blank" rel="noopener">Proceedings</a>
-            </div>
-          </div>
-        </article>
+        <div class="work-grid">
 
-        <!-- ── PAPER 3 ── -->
-        <article class="pub-card" data-tags="ai-safety">
-          <img src="images/papers/paper3.png" class="pub-thumb" alt="Silent Tokens paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-neurips">
-              <img src="images/logos/neurips-logo.svg" alt="NeurIPS" class="pub-venue-logo" />
-              <span class="pub-venue">NeurIPS 2025 · Workshop</span>
+          <article class="work-card">
+            <div class="work-media">
+              <img src="images/papers/paper1.png" alt="Figure from Step-Wise Refusal Dynamics" loading="lazy" />
             </div>
-            <h3 class="pub-title">Silent Tokens, Loud Effects: Padding in LLMs</h3>
-            <p class="pub-authors">Rom Himelstein, Amit LeVi, Yonatan Belinkov, Avi Mendelson</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2510.01238" class="tag" target="_blank" rel="noopener">arXiv</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- ── PAPER 4 ── -->
-        <article class="pub-card" data-tags="hallucination">
-          <img src="images/papers/paper6.jpg" class="pub-thumb" alt="Hallucination Detection paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-acl">
-              <img src="images/logos/aacl-logo.svg" alt="AACL" class="pub-venue-logo" />
-              <span class="pub-venue">AACL 2025 · Workshop</span>
-            </div>
-            <h3 class="pub-title">Leveraging NTPs for Efficient Hallucination Detection in VLMs</h3>
-            <p class="pub-authors">Ofir Azachi, Kfir Eliyahu, Eyal El Ani, Rom Himelstein, Roi Reichart, Yuval Pinter, Nitay Calderon</p>
-            <div class="pub-links">
-              <a href="https://aclanthology.org/2025.chomps-main.4/" class="tag" target="_blank" rel="noopener">ACL Anthology</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- ── PAPER 5 ── -->
-        <article class="pub-card" data-tags="quantization">
-          <img src="images/papers/paper4.png" class="pub-thumb" alt="Per-Task Quantization paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-arxiv">
-              <img src="images/logos/arxiv-logo.svg" alt="arXiv" class="pub-venue-logo" />
-              <span class="pub-venue">arXiv · 2025</span>
-            </div>
-            <h3 class="pub-title">You Had One Job: Per-Task Quantization Using LLMs' Hidden Representations</h3>
-            <p class="pub-authors">Amit LeVi, Raz Lapid, Rom Himelstein, Chaim Baskin, Ravid Shwartz Ziv, Avi Mendelson</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2511.06516" class="tag" target="_blank" rel="noopener">arXiv</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- ── PAPER 6 ── -->
-        <article class="pub-card" data-tags="ai-safety llm-security">
-          <img src="images/papers/paper5.png" class="pub-thumb" alt="Jailbreak Initializations paper figure" loading="lazy" />
-          <div class="pub-content">
-            <div class="pub-venue-badge venue-acl">
-              <img src="images/logos/emnlp-logo.svg" alt="EMNLP" class="pub-venue-logo" />
-              <span class="pub-venue">EMNLP 2025 · Findings</span>
-            </div>
-            <h3 class="pub-title">Jailbreak Attack Initializations as Extractors of Compliance Directions</h3>
-            <p class="pub-authors">Amit LeVi, Rom Himelstein, Yaniv Nemcovsky, Avi Mendelson, Chaim Baskin</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2502.09755" class="tag" target="_blank" rel="noopener">arXiv</a>
-              <a href="https://aclanthology.org/2025.findings-emnlp.354/" class="tag" target="_blank" rel="noopener">ACL Anthology</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════
-       PROJECTS
-       ── To add a project: copy one <article class="project-card"> block.
-  ═══════════════════════════════════════════ -->
-  <section id="projects" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Projects</h2>
-      <div class="project-grid">
-
-        <!-- 01 · Adversarial Attacks -->
-        <article class="project-card">
-          <img src="images/projects/project1.jpeg" class="project-thumb" alt="Adversarial Attacks on Text Classifiers" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Adversarial Attacks on Text Classifiers</h3>
-              <span class="project-num">01</span>
-            </div>
-            <p>Gradient-based adversarial attack framework for text classifiers using static embedding space optimization. Demonstrated high success rates on BERT and ModernBERT toxic comment classifiers.</p>
-            <div class="project-tags"><span>Python</span><span>NLP</span><span>BERT</span></div>
-          </div>
-        </article>
-
-        <!-- 02 · SuperWiser -->
-        <article class="project-card">
-          <img src="images/projects/project2.jpeg" class="project-thumb" alt="SuperWiser AI supervisor matching" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>SuperWiser</h3>
-              <span class="project-num">02</span>
-            </div>
-            <p>AI assistant that matches students with research supervisors using GPT API and Qdrant vector database. Analyzes research interests, refines CVs, and drafts professional introduction emails.</p>
-            <div class="project-tags"><span>RAG</span><span>Agents</span><span>GPT API</span></div>
-            <a href="https://github.com/wr0om/SuperWiser2" class="btn btn-outline project-link" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <!-- 03 · Predicting Ethereum Gas -->
-        <article class="project-card">
-          <img src="images/projects/project3.jpeg" class="project-thumb" alt="Predicting Ethereum Gas Fees" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Predicting Ethereum Gas Fees</h3>
-              <span class="project-num">03</span>
-            </div>
-            <p>LSTM-based model to predict Ethereum gas fee distributions for future blocks. Integrated SARIMA and Prophet forecasting techniques with optimized gas bidding strategies.</p>
-            <div class="project-tags"><span>LSTM</span><span>Blockchain</span><span>Forecasting</span></div>
-          </div>
-        </article>
-
-        <!-- 04 · Autonomous Drone -->
-        <article class="project-card">
-          <img src="images/projects/project4.png" class="project-thumb" alt="Autonomous Drone Defense against hostile UAVs" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Autonomous Drone Defense</h3>
-              <span class="project-num">04</span>
-            </div>
-            <p>Autonomous drone in Webots simulation to defend against hostile UAVs. Utilized advanced path planning and motion planning techniques for precise movement execution.</p>
-            <div class="project-tags"><span>Robotics</span><span>Webots</span><span>Path Planning</span></div>
-            <a href="https://github.com/wr0om/cogrobs-project" class="btn btn-outline project-link" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <!-- 05 · Hallucinations in VLMs -->
-        <article class="project-card">
-          <img src="images/projects/project5.png" class="project-thumb" alt="Hallucinations in Vision-Language Models" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Hallucinations in Vision-Language Models</h3>
-              <span class="project-num">05</span>
-            </div>
-            <p>Created and annotated a hallucination dataset for a vision-language model. Analyzed output logits to predict hallucinations in text descriptions, identifying patterns in generative model errors.</p>
-            <div class="project-tags"><span>VLM</span><span>Dataset</span><span>Annotation</span></div>
-            <a href="https://huggingface.co/datasets/wrom/Language-Vision-Hallucinations" class="btn btn-outline project-link" target="_blank" rel="noopener">Dataset ↗</a>
-          </div>
-        </article>
-
-        <!-- 06 · Flights Time Series -->
-        <article class="project-card">
-          <img src="images/projects/project6.jpeg" class="project-thumb" alt="Israel Flight Traffic Forecasting" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Israel Flight Traffic Forecasting</h3>
-              <span class="project-num">06</span>
-            </div>
-            <p>In-depth comparison of advanced and classic time series techniques — SARIMA, Prophet, and LSTM — to forecast inbound and outbound flight volumes in Israel.</p>
-            <div class="project-tags"><span>LSTM</span><span>SARIMA</span><span>Time Series</span></div>
-          </div>
-        </article>
-
-        <!-- 07 · Air Glove -->
-        <article class="project-card">
-          <img src="images/projects/project7.jpeg" class="project-thumb" alt="Air Glove IoT hand gesture recognition" loading="lazy" />
-          <div class="project-content">
-            <div class="project-meta">
-              <h3>Air Glove</h3>
-              <span class="project-num">07</span>
-            </div>
-            <p>IoT smart glove translating hand movements into English characters using an IMU sensor and SVM classifier. Integrated with an Android app to display and read text aloud.</p>
-            <div class="project-tags"><span>IoT</span><span>SVM</span><span>Android</span></div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════
-       TALKS & APPEARANCES
-       ── To add a talk: copy one <article class="timeline-item"> block.
-       ── Badge classes: badge-conference · badge-industry · badge-workshop
-  ═══════════════════════════════════════════ -->
-  <section id="talks" class="section">
-    <div class="container">
-      <h2 class="section-title">Talks &amp; Appearances</h2>
-      <div class="timeline">
-
-        <article class="timeline-item">
-          <span class="timeline-year">2026</span>
-          <div class="timeline-card">
-            <a href="https://www.radware.com/" class="event-badge badge-industry" target="_blank" rel="noopener">Radware</a>
-            <p class="talk-title">AI Security Research</p>
-            <p class="talk-date">March 25, 2026</p>
-            <div class="talk-links">
-              <a href="https://radware.zoom.us/rec/share/hkhTKzhg1d0nH0CtNz7OB3m0YkWAVVHdqMpij_lfAhWuHnUD_P_3uwJJdi_GXJt0.HO0XNvpoktQqwk6F?startTime=1774443736000" class="tag" target="_blank" rel="noopener">Recording ↗</a>
-              <span class="passcode-badge">
-                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                HHC!Zj1x.
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <article class="timeline-item">
-          <span class="timeline-year">2026</span>
-          <div class="timeline-card">
-            <a href="https://aaai.org/conference/aaai/aaai-26/" class="event-badge badge-conference" target="_blank" rel="noopener">AAAI 2026</a>
-            <p class="talk-title">Silenced Biases: The Dark Side LLMs Learned to Refuse</p>
-            <div class="talk-links">
-              <a href="https://underline.io/events/501/sessions/21734/lecture/143406-silenced-biases-the-dark-side-llms-learned-to-refuse" class="tag" target="_blank" rel="noopener">Recording ↗</a>
-              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/41078" class="tag" target="_blank" rel="noopener">Proceedings ↗</a>
-            </div>
-            <div class="talk-video-wrap">
-              <video id="aaai-talk-video" class="talk-video" controls playsinline preload="none"
-                poster=""
-                aria-label="AAAI 2026 talk recording: Silenced Biases">
-              </video>
-              <div class="talk-video-fallback">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                <span>Video unavailable — </span>
-                <a href="https://underline.io/events/501/sessions/21734/lecture/143406-silenced-biases-the-dark-side-llms-learned-to-refuse" target="_blank" rel="noopener">watch on Underline ↗</a>
+            <div class="work-body">
+              <div class="badges"><span class="badge badge-accent">EMNLP 2026 · Main · Oral</span></div>
+              <h3>Step-Wise Refusal Dynamics in Autoregressive and Diffusion Language Models</h3>
+              <p class="work-summary">
+                We study how refusal develops during generation in autoregressive and diffusion LMs. Diffusion
+                remasking lets models recover from harmful intermediate outputs, and switching to diffusion sampling
+                improves jailbreak robustness with the same weights. We also propose SRI, an internal signal used
+                for low-cost jailbreak detection.
+              </p>
+              <div class="links">
+                <a href="https://aclanthology.org/2026.emnlp-main.617/" target="_blank" rel="noopener">Paper</a>
+                <a href="https://arxiv.org/abs/2602.02600" target="_blank" rel="noopener">arXiv</a>
               </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="timeline-item">
-          <span class="timeline-year">2025</span>
-          <div class="timeline-card">
-            <a href="https://blackhat.com/sector/2025/briefings/schedule/#one-agent-to-rule-them-all-how-one-malicious-agent-hijacksa2asystem-47297" class="event-badge badge-blackhat" target="_blank" rel="noopener">
-              <img src="images/logos/blackhat-logo.svg" alt="Black Hat" class="event-logo" />
-            </a>
-            <p class="talk-title">Google A2A Protocol: Security Vulnerabilities in Multi-Agent AI Systems</p>
-          </div>
-        </article>
+          <article class="work-card">
+            <div class="work-media work-media-stat" aria-hidden="true">
+              <div class="stat-block">
+                <span class="stat-from">36%</span>
+                <span class="stat-arrow">→</span>
+                <span class="stat-to">1.1%</span>
+                <span class="stat-label">cross-model attack success on Mistral</span>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="badges"><span class="badge badge-accent">NeurIPS 2026</span></div>
+              <h3>AnchorRep: Defending LLMs Against Cross-Model Adversarial Transfer</h3>
+              <p class="work-summary">
+                A LoRA-based defense against adversarial prompts transferred from other models. It pushes
+                harmful-prompt representations away from a frozen anchor model, reducing transferred attack success
+                to 1.1% or less across five models, with less over-refusal and degenerate output than prior defenses.
+              </p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2609.32602" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://github.com/galwert/AnchorRep" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
 
-        <article class="timeline-item">
-          <span class="timeline-year">2025</span>
-          <div class="timeline-card">
-            <a href="https://gdg.community.dev/events/details/google-gdg-haifa-presents-devfest-haifa-2025-the-intersection-between-cybersecurity-and-ai/" class="event-badge badge-workshop" target="_blank" rel="noopener">Google DevFest Haifa</a>
-            <p class="talk-title">Sustainable AI Security: Unsolved Problems from LLMs to Multi-Agent Systems</p>
-          </div>
-        </article>
+          <article class="work-card">
+            <div class="work-media">
+              <img src="images/papers/paper5.png" alt="Figure from Jailbreak Attack Initializations" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="badges"><span class="badge badge-accent">EMNLP 2025 · Findings</span></div>
+              <h3>Jailbreak Attack Initializations as Extractors of Compliance Directions</h3>
+              <p class="work-summary">
+                Gradient-based jailbreaks and their initializations converge to a shared compliance direction that
+                suppresses refusal. We propose CRI, an initialization along this direction that raises attack
+                success rate and reduces compute.
+              </p>
+              <div class="links">
+                <a href="https://aclanthology.org/2025.findings-emnlp.354/" target="_blank" rel="noopener">Paper</a>
+                <a href="https://arxiv.org/abs/2502.09755" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
 
-        <article class="timeline-item">
-          <span class="timeline-year">2025</span>
-          <div class="timeline-card">
-            <a href="https://zenity.ai/" class="event-badge badge-industry" target="_blank" rel="noopener">Zenity</a>
-            <p class="talk-title">AI Security Research</p>
-          </div>
-        </article>
+          <article class="work-card">
+            <div class="work-media">
+              <img src="images/papers/paper3.png" alt="Figure from Silent Tokens, Loud Effects" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="badges"><span class="badge badge-accent">NeurIPS 2025 · Workshop</span><span class="badge">First author</span></div>
+              <h3>Silent Tokens, Loud Effects: Padding in LLMs</h3>
+              <p class="work-summary">
+                We measure how padding in batched inference affects Llama, Gemma and Qwen. Small amounts of padding
+                shift hidden representations, degrade generation quality in smaller models, change bias, and weaken
+                safety guardrails.
+              </p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2510.01238" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
 
-        <article class="timeline-item">
-          <span class="timeline-year">2025</span>
-          <div class="timeline-card">
-            <a href="https://www.team8.vc/" class="event-badge badge-industry" target="_blank" rel="noopener">Team8</a>
-            <p class="talk-title">AI Security Research</p>
-          </div>
-        </article>
-
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════════════════════
-       FOOTER / CONTACT
-  ═══════════════════════════════════════════ -->
+    <!-- ═════════════ NEWS ═════════════
+         Newest first. To add: copy one <li>. -->
+    <section id="news" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <h2>News</h2>
+        </div>
+        <ol class="news">
+          <li><time>Oct 2026</time><p>Three papers accepted to the <b>NeurIPS 2026 TAE</b> workshop (Can We Trust AI Evaluation?), on stability-based evaluation and visual fairness.</p></li>
+          <li><time>Sep 2026</time><p><b>AnchorRep</b> accepted to <b>NeurIPS 2026</b>.</p></li>
+          <li><time>Sep 2026</time><p><b>Step-Wise Refusal Dynamics</b> accepted to the <b>EMNLP 2026</b> main conference as an <b>oral</b>.</p></li>
+          <li><time>Jul 2026</time><p>Two papers at <b>ICML 2026</b> workshops: <i>Linguistic Firewall</i> (AIWILD) and <i>You Had One Job</i> (AdaptFM).</p></li>
+          <li><time>Jun 2026</time><p><b>Honorable Mention</b> in the <b>Israeli National AI Safety Research Award</b> for <i>Silenced Biases</i>, with Amit LeVi. <a href="https://www.cs.technion.ac.il/news/view-new.php?nwid=1632" target="_blank" rel="noopener">Technion news ↗</a></p></li>
+          <li><time>Mar 2026</time><p>Talk on AI security research at <b>Radware</b>.</p></li>
+          <li><time>Jan 2026</time><p>Oral presentation of <i>Silenced Biases</i> at <b>AAAI 2026</b>, AI Alignment Track, in Singapore.</p></li>
+          <li><time>2025–26</time><p><b>Head TA</b> for Technion course 236207, <i>Topics in Adversarial Attacks on Deep Learning Models</i>.</p></li>
+          <li><time>Oct 2025</time><p>Spoke at <b>Black Hat SecTor 2025</b> on how one malicious agent can hijack a Google A2A multi-agent system.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═════════════ PUBLICATIONS ═════════════
+         Grouped by year. data-type: conference | workshop. Add "first" for first-author papers. -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <h2>Publications</h2>
+            <p class="section-sub">Full record on <a href="https://scholar.google.com/citations?user=QhRpd7MAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter publications">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="conference">Conference</button>
+            <button class="filter" data-filter="workshop">Workshop</button>
+            <button class="filter" data-filter="first">First author</button>
+          </div>
+        </div>
+
+        <h3 class="pub-year">2026</h3>
+        <ul class="pubs">
+          <li class="pub" data-type="conference">
+            <span class="pub-venue v-conf">EMNLP 2026 · Oral</span>
+            <div>
+              <p class="pub-title">Step-Wise Refusal Dynamics in Autoregressive and Diffusion Language Models</p>
+              <p class="pub-authors">Eliron Rahimi, Elad Hirshel, <b>Rom Himelstein</b>, Amit LeVi, Avi Mendelson, Chaim Baskin</p>
+              <p class="links"><a href="https://aclanthology.org/2026.emnlp-main.617/" target="_blank" rel="noopener">ACL Anthology</a><a href="https://arxiv.org/abs/2602.02600" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="conference">
+            <span class="pub-venue v-conf">NeurIPS 2026</span>
+            <div>
+              <p class="pub-title">AnchorRep: Defending LLMs Against Cross-Model Adversarial Transfer via Representation Repulsion</p>
+              <p class="pub-authors">Gal Wertheizer, <b>Rom Himelstein</b>, Tomer Peretz, Avi Mendelson</p>
+              <p class="links"><a href="https://arxiv.org/abs/2609.32602" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/galwert/AnchorRep" target="_blank" rel="noopener">Code</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="conference first">
+            <span class="pub-venue v-conf">AAAI 2026 · Oral</span>
+            <div>
+              <p class="pub-title">Silenced Biases: The Dark Side LLMs Learned to Refuse</p>
+              <p class="pub-authors"><b>Rom Himelstein</b>, Amit LeVi, Brit Youngmann, Yaniv Nemcovsky, Avi Mendelson</p>
+              <p class="pub-note">AI Alignment Track · Honorable Mention, Israeli National AI Safety Research Award</p>
+              <p class="links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/41078" target="_blank" rel="noopener">Proceedings</a><a href="https://arxiv.org/abs/2511.03369" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">NeurIPS 2026 · TAE</span>
+            <div>
+              <p class="pub-title">Generalization Is Stability, Not Accuracy: Multi-Axis Evaluation of LLMs</p>
+              <p class="pub-authors">Nagham Omar, Mahmoud Jabarin, Maya Rozenshtein, <b>Rom Himelstein</b>, Avi Mendelson, Amit LeVi</p>
+              <p class="links"><a href="https://arxiv.org/abs/2610.01428" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">NeurIPS 2026 · TAE</span>
+            <div>
+              <p class="pub-title">Measuring Stability via Minimal Context Interventions</p>
+              <p class="pub-authors">E. Hadad, <b>Rom Himelstein</b>, Amit LeVi, Brit Youngmann, Avi Mendelson</p>
+              <p class="links"><a href="https://neurips.cc/virtual/2026/178235" target="_blank" rel="noopener">NeurIPS</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">NeurIPS 2026 · TAE</span>
+            <div>
+              <p class="pub-title">Visual Fairness Misalignment: AI Models Prefer People Based on How They Look</p>
+              <p class="pub-authors">M. Jbareen, Amit LeVi, <b>Rom Himelstein</b>, Avi Mendelson, Brit Youngmann</p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">ICML 2026 · AIWILD</span>
+            <div>
+              <p class="pub-title">Linguistic Firewall: Geometry as Defense in Multi-Agent Systems Routing</p>
+              <p class="pub-authors">Dvir Alsheich, Adar Peleg, Ben Hagag, <b>Rom Himelstein</b>, Amit LeVi, Avi Mendelson</p>
+              <p class="links"><a href="https://arxiv.org/abs/2606.30555" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">ICML 2026 · AdaptFM</span>
+            <div>
+              <p class="pub-title">You Had One Job: Per-Task Quantization Using LLMs' Hidden Representations</p>
+              <p class="pub-authors">Amit LeVi, Raz Lapid, <b>Rom Himelstein</b>, Chaim Baskin, Ravid Shwartz-Ziv, Avi Mendelson</p>
+              <p class="links"><a href="https://arxiv.org/abs/2511.06516" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+        </ul>
+
+        <h3 class="pub-year">2025</h3>
+        <ul class="pubs">
+          <li class="pub" data-type="conference">
+            <span class="pub-venue v-conf">EMNLP 2025 · Findings</span>
+            <div>
+              <p class="pub-title">Jailbreak Attack Initializations as Extractors of Compliance Directions</p>
+              <p class="pub-authors">Amit LeVi, <b>Rom Himelstein</b>, Yaniv Nemcovsky, Avi Mendelson, Chaim Baskin</p>
+              <p class="links"><a href="https://aclanthology.org/2025.findings-emnlp.354/" target="_blank" rel="noopener">ACL Anthology</a><a href="https://arxiv.org/abs/2502.09755" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop first">
+            <span class="pub-venue v-ws">NeurIPS 2025 · Workshop</span>
+            <div>
+              <p class="pub-title">Silent Tokens, Loud Effects: Padding in LLMs</p>
+              <p class="pub-authors"><b>Rom Himelstein</b>, Amit LeVi, Yonatan Belinkov, Avi Mendelson</p>
+              <p class="links"><a href="https://arxiv.org/abs/2510.01238" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-type="workshop">
+            <span class="pub-venue v-ws">AACL 2025 · CHOMPS</span>
+            <div>
+              <p class="pub-title">Leveraging NTPs for Efficient Hallucination Detection in VLMs</p>
+              <p class="pub-authors">Ofir Azachi, Kfir Eliyahu, Eyal El Ani, <b>Rom Himelstein</b>, Roi Reichart, Yuval Pinter, Nitay Calderon</p>
+              <p class="links"><a href="https://aclanthology.org/2025.chomps-main.4/" target="_blank" rel="noopener">ACL Anthology</a><a href="https://arxiv.org/abs/2509.20379" target="_blank" rel="noopener">arXiv</a><a href="https://huggingface.co/datasets/wrom/Language-Vision-Hallucinations" target="_blank" rel="noopener">Dataset</a></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═════════════ TALKS + TEACHING ═════════════ -->
+    <section id="talks" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <h2>Talks &amp; Teaching</h2>
+        </div>
+
+        <div class="talks-layout">
+          <div class="talk-feature">
+            <div class="talk-video-wrap">
+              <video id="aaai-talk-video" class="talk-video" controls playsinline preload="none"
+                aria-label="AAAI 2026 talk recording: Silenced Biases"></video>
+              <div class="talk-video-fallback">
+                <span>Video unavailable here.</span>
+                <a href="https://underline.io/events/501/sessions/21734/lecture/143406-silenced-biases-the-dark-side-llms-learned-to-refuse" target="_blank" rel="noopener">Watch on Underline ↗</a>
+              </div>
+            </div>
+            <p class="talk-feature-cap"><b>AAAI 2026 oral, Singapore.</b> Silenced Biases: The Dark Side LLMs Learned to Refuse</p>
+          </div>
+
+          <ul class="talks">
+            <li>
+              <span class="talk-when">Mar 2026</span>
+              <div>
+                <p class="talk-where">Radware</p>
+                <p class="talk-what">AI Security Research</p>
+                <p class="links">
+                  <a href="https://radware.zoom.us/rec/share/hkhTKzhg1d0nH0CtNz7OB3m0YkWAVVHdqMpij_lfAhWuHnUD_P_3uwJJdi_GXJt0.HO0XNvpoktQqwk6F?startTime=1774443736000" target="_blank" rel="noopener">Recording</a>
+                  <span class="passcode" title="Recording passcode">passcode <code>HHC!Zj1x.</code></span>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="talk-when">Jan 2026</span>
+              <div>
+                <p class="talk-where">AAAI 2026 · Oral</p>
+                <p class="talk-what">Silenced Biases: The Dark Side LLMs Learned to Refuse</p>
+                <p class="links"><a href="https://underline.io/events/501/sessions/21734/lecture/143406-silenced-biases-the-dark-side-llms-learned-to-refuse" target="_blank" rel="noopener">Recording</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="talk-when">Oct 2025</span>
+              <div>
+                <p class="talk-where">Black Hat SecTor 2025</p>
+                <p class="talk-what">One Agent to Rule Them All: How One Malicious Agent Hijacks an A2A System</p>
+                <p class="links"><a href="https://blackhat.com/sector/2025/briefings/schedule/#one-agent-to-rule-them-all-how-one-malicious-agent-hijacksa2asystem-47297" target="_blank" rel="noopener">Abstract</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="talk-when">2025</span>
+              <div>
+                <p class="talk-where">Google DevFest Haifa</p>
+                <p class="talk-what">Sustainable AI Security: Unsolved Problems from LLMs to Multi-Agent Systems</p>
+                <p class="links"><a href="https://gdg.community.dev/events/details/google-gdg-haifa-presents-devfest-haifa-2025-the-intersection-between-cybersecurity-and-ai/" target="_blank" rel="noopener">Event</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="talk-when">2025</span>
+              <div>
+                <p class="talk-where">Zenity · Team8</p>
+                <p class="talk-what">Invited talks on AI security research</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="teaching">
+          <span class="teaching-kicker">Teaching</span>
+          <p>
+            <b>Head TA</b>, <i>Topics in Adversarial Attacks on Deep Learning Models</i> (236207),
+            Technion, Winter 2025–26, with Prof. Avi Mendelson.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ PROJECTS ═════════════ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects</h2>
+          
+        </div>
+        <div class="project-grid">
+
+          <article class="project project-wide">
+            <img src="images/projects/project1.jpeg" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Adversarial Attacks on Text Classifiers</h3>
+              <p>Gradient-based attacks that optimize in static embedding space, reaching high success rates against BERT and ModernBERT toxicity classifiers.</p>
+              <p class="project-tags">Python · NLP · BERT</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project5.png" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Hallucinations in Vision-Language Models</h3>
+              <p>Built and annotated a VLM hallucination dataset (1,400 statements) and predicted hallucinations from output logits. Became the AACL 2025 CHOMPS paper.</p>
+              <p class="project-tags">VLM · Dataset · <a href="https://huggingface.co/datasets/wrom/Language-Vision-Hallucinations" target="_blank" rel="noopener">Hugging Face ↗</a></p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project2.jpeg" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>SuperWiser</h3>
+              <p>A RAG agent that matches students with research supervisors, refines CVs, and drafts introduction emails, using the GPT API and Qdrant.</p>
+              <p class="project-tags">RAG · Agents · <a href="https://github.com/wr0om/SuperWiser2" target="_blank" rel="noopener">GitHub ↗</a></p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project4.png" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Autonomous Drone Defense</h3>
+              <p>An autonomous drone in Webots that intercepts hostile UAVs using path and motion planning.</p>
+              <p class="project-tags">Robotics · Webots · <a href="https://github.com/wr0om/cogrobs-project" target="_blank" rel="noopener">GitHub ↗</a></p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project3.jpeg" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Predicting Ethereum Gas Fees</h3>
+              <p>LSTM, SARIMA and Prophet forecasts of gas-fee distributions for future blocks, with optimized bidding strategies.</p>
+              <p class="project-tags">LSTM · Blockchain · Forecasting</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project6.jpeg" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Israel Flight Traffic Forecasting</h3>
+              <p>A comparison of SARIMA, Prophet and LSTM for forecasting inbound and outbound flight volumes in Israel.</p>
+              <p class="project-tags">Time Series · LSTM · SARIMA</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/projects/project7.jpeg" alt="" loading="lazy" />
+            <div class="project-body">
+              <h3>Air Glove</h3>
+              <p>An IoT glove that turns hand motion into English characters with an IMU and an SVM, plus an Android app that reads the text aloud.</p>
+              <p class="project-tags">IoT · SVM · Android</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═════════════ CONTACT ═════════════ -->
   <footer id="contact" class="footer">
     <div class="container footer-inner">
-      <p class="footer-name">Rom Himelstein</p>
-      <p class="footer-tagline">MSc · ATLAS Lab · Technion – Israel Institute of Technology</p>
-      <div class="footer-links">
-        <a href="https://github.com/wr0om" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://scholar.google.com/citations?user=QhRpd7MAAAAJ" target="_blank" rel="noopener">Scholar</a>
-        <a href="https://www.linkedin.com/in/technion/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:romh@campus.technion.ac.il">Email</a>
+      <div>
+        <h2>Contact</h2>
+        <p>For research collaborations or talk invitations, email me.</p>
+        <button class="btn btn-primary copy-email" data-email="romh@campus.technion.ac.il">
+          <span class="copy-label">romh@campus.technion.ac.il</span>
+          <span class="copy-done">Copied to clipboard</span>
+        </button>
       </div>
-      <p class="footer-copy">© 2026 Rom Himelstein</p>
+      <ul class="footer-links">
+        <li><a href="https://scholar.google.com/citations?user=QhRpd7MAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://github.com/wr0om" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/technion/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0009-0003-1071-8614" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://huggingface.co/wrom" target="_blank" rel="noopener">Hugging Face</a></li>
+      </ul>
     </div>
+    <div class="container footer-copy">© 2026 Rom Himelstein · ATLAS Lab, Technion</div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js" defer></script>
   <script>
-    // ── 0. HLS video player ───────────────────────────────────────────────────
-    (function () {
+    // AAAI talk video (HLS stream from Underline; falls back to a link)
+    window.addEventListener('load', function () {
       const video = document.getElementById('aaai-talk-video');
-      const wrap  = video && video.closest('.talk-video-wrap');
-      if (!video || !wrap) return;
+      if (!video) return;
+      const wrap = video.closest('.talk-video-wrap');
       const src = 'https://assets.underline.io/video/87935/file/abr/adc5cb8ed0b1ac42d80fc180664ba2d4.m3u8';
-      const showFallback = () => {
-        video.style.display = 'none';
-        const fb = wrap.querySelector('.talk-video-fallback');
-        if (fb) fb.style.display = 'flex';
-      };
-      if (typeof Hls !== 'undefined' && Hls.isSupported()) {
+      const fallback = () => wrap.classList.add('is-fallback');
+      if (window.Hls && Hls.isSupported()) {
         const hls = new Hls({ enableWorker: false });
-        hls.on(Hls.Events.ERROR, (e, data) => { if (data.fatal) showFallback(); });
+        hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) fallback(); });
         hls.loadSource(src);
         hls.attachMedia(video);
       } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
         video.src = src;
-        video.addEventListener('error', showFallback);
+        video.addEventListener('error', fallback);
       } else {
-        showFallback();
+        fallback();
       }
-    })();
+    });
 
-    // ── 2. Copy email ─────────────────────────────────────────────────────────
-    const copyBtn = document.querySelector('.copy-email');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', () => {
-        navigator.clipboard.writeText(copyBtn.dataset.email).then(() => {
-          copyBtn.classList.add('copied');
-          setTimeout(() => copyBtn.classList.remove('copied'), 2000);
-        }).catch(() => {
-          window.location.href = 'mailto:' + copyBtn.dataset.email;
-        });
+    // Copy email
+    document.querySelectorAll('.copy-email').forEach(btn => {
+      btn.addEventListener('click', () => {
+        navigator.clipboard.writeText(btn.dataset.email).then(() => {
+          btn.classList.add('copied');
+          setTimeout(() => btn.classList.remove('copied'), 2000);
+        }).catch(() => { location.href = 'mailto:' + btn.dataset.email; });
       });
-    }
+    });
 
-    // ── 4. Nav active-section highlighting ───────────────────────────────────
-    const sections = document.querySelectorAll('section[id], footer[id]');
-    const navAs = document.querySelectorAll('.nav-links a');
-    const sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navAs.forEach(a => a.classList.remove('active'));
-          const link = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
-          if (link) link.classList.add('active');
-        }
+    // Publication filters
+    const filters = document.querySelectorAll('.filter');
+    filters.forEach(f => f.addEventListener('click', () => {
+      filters.forEach(x => x.classList.toggle('is-active', x === f));
+      const want = f.dataset.filter;
+      document.querySelectorAll('.pub').forEach(p => {
+        p.hidden = want !== 'all' && !p.dataset.type.split(' ').includes(want);
       });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    sections.forEach(s => sectionObserver.observe(s));
+      document.querySelectorAll('.pubs').forEach(list => {
+        const any = [...list.children].some(li => !li.hidden);
+        list.hidden = !any;
+        list.previousElementSibling.hidden = !any;
+      });
+    }));
+
+    // Active nav link
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id], footer[id]').forEach(s => obs.observe(s));
   </script>
-
 </body>
 </html>
