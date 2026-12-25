@@ -38,4 +38,4 @@ Images live in `images/` (profile photo) and `images/papers/` (paper thumbnails 
 
 **Paper thumbnails** are named sequentially (`paper1.png`, `paper2.png`, ...) and should be added to `images/papers/`. Add `loading="lazy"` on `<img>` tags for thumbnails.
 
-**Social/external links** used throughout: GitHub (`wr0om`), Google Scholar, LinkedIn, Email (`romhim@campus.technion.ac.il`), arXiv, ACL Anthology.
+**Social/external links** used throughout: GitHub (`wr0om`), Google Scholar, LinkedIn, Email (`romh@technion.ac.il`), arXiv, ACL Anthology.
